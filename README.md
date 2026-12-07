@@ -15,7 +15,7 @@ The Electronic Health Record (EHR) application provides a basic interface for en
 It is developed as an educational demonstration to understand frontend web development, browser-based data storage, and cloud application deployment using Microsoft Azure.
 
 ## ✨ Features
-
+  
 - **Patient Registration:** Add patient information through a simple entry form.
 - **Patient ID Management:** Enter unique patient identifiers using letters, numbers, and hyphens.
 - **Patient Details:** Record patient name, age, and clinical notes.
