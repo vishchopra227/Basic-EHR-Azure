@@ -7,7 +7,7 @@ This project demonstrates how a basic healthcare record management system can be
 ## 🌐 Live Demo 
  
 **[Visit the EHR Web Application](https://mango-glacier-0704e7800.3.azurestaticapps.net/)**
-
+ 
 ## 📌 Project Overview 
  
 The Electronic Health Record (EHR) application provides a basic interface for entering, storing, viewing, and searching patient information.
