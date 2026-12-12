@@ -10,7 +10,7 @@ This project demonstrates how a basic healthcare record management system can be
  
 ## 📌 Project Overview  
    
-The Electronic Health Record (EHR) application provides a basic interface for entering, storing, viewing, and searching patient information.
+The Electronic Health Record (EHR) application provides a basic interface for entering, storing, viewing, and searching patient information.   
 
 It is developed as an educational demonstration to understand frontend web development, browser-based data storage, and cloud application deployment using Microsoft Azure.
 
